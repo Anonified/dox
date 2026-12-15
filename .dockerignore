@@ -1,0 +1,10 @@
+node_modules
+.next
+.git
+data
+.env
+.env*.local
+*.log
+tsconfig.tsbuildinfo
+ui-test.mjs
+ui-debug.mjs
